@@ -19,6 +19,36 @@ This is the first update to our app. Jeez **goodness** by kept more sensually a 
 - [Changes to Privacy Policy](/privacypolicy)
 <br> -->
 
+## 7.1.0
+#### Aug 1, 2026
+
+* Completely rebuilt the app from the ground up using the latest iOS APIs. After 6 years on the App Store, KEV finally gets the modern foundation it needed, while keeping the familiar UI intact.
+* Added support for Apple's new Liquid Glass design language.
+* Dropped support for older devices to fully embrace the latest technologies and deliver a better experience.
+* Introduced a redesigned watchOS app with Tint data.
+
+## 7.0.1
+#### Jan 11, 2026
+
+* Enhanced UI with completion feedback.
+* Added pinch-to-zoom support up to 5x magnification.
+
+## 6.5.2
+#### Jul 30, 2025
+
+* Resolved a black screen issue on older devices.
+
+## 6.5.1
+#### Mar 27, 2025
+
+* Bug fixes.
+* Expanded video tutorials.
+
+## 6.5
+#### Dec 18, 2024
+
+* Bug fixes.
+
 ## 6.4.5
 #### Sep 28, 2024
 
