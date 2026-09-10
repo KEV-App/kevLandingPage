@@ -15,7 +15,7 @@ It is a one-time purchase on the App Store. No subscription, no ads, no in-app p
 
 ## Who makes it
 
-KEV is built by **Satnam Singh**, an independent iOS developer. The app has been on the App Store since 2020 and is currently at version {{ site.app_version }}, rated {{ site.app_rating }} by {{ site.app_rating_count }} users.
+KEV is built by **Satnam Singh**, an independent iOS developer. The app has been on the App Store since 2020 and is currently at version {{ site.app_version }}. It has been downloaded over {{ site.app_downloads }} times and holds {{ site.app_rating }} stars from {{ site.app_rating_count }} ratings - as a paid app with no free tier.
 
 Questions, bug reports and feature requests go straight to [{{ site.email_address }}](mailto:{{ site.email_address }}) and are read by the person who wrote the code.
 

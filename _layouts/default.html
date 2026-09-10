@@ -10,7 +10,7 @@
 	<header class="hero">
 		<div class="wrap hero-grid">
 			<div class="hero-copy">
-				<span class="eyebrow">★ 4.5 / 5 · <b>The #1 White Balance app</b></span>
+				<span class="eyebrow">★ <span data-rating>{{ site.app_rating }}</span> / 5 · <b>The #1 White Balance app</b></span>
 				<h1>Pro <span class="grad">White Balance Meter</span> in your pocket.</h1>
 				<p class="lede">
 					KEV turns your iPhone or iPad into an accurate light meter. Point the
@@ -400,7 +400,7 @@
 				</details>
 				<details>
 					<summary>Is KEV an accurate light meter?</summary>
-					<p>KEV was calibrated against a Sekonic C-700R-U SpectroMaster Color Meter and is rated 4.5★ by 1,000+ users on the App Store. Accuracy ranges from fair to near 100% depending on lighting conditions and your device's camera. <a href="{{ '/learn/kelvin-meter/' | relative_url }}" target="_self">What a Kelvin meter does &rarr;</a></p>
+					<p>KEV was calibrated against a Sekonic C-700R-U SpectroMaster Color Meter and is rated {{ site.app_rating }}★ from {{ site.app_rating_count }} App Store ratings, with over {{ site.app_downloads }} downloads. Accuracy ranges from fair to near 100% depending on lighting conditions and your device's camera. <a href="{{ '/learn/kelvin-meter/' | relative_url }}" target="_self">What a Kelvin meter does &rarr;</a></p>
 				</details>
 				<details>
 					<summary>Can I use KEV as a tint meter?</summary>

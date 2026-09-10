@@ -34,6 +34,11 @@ app_price_value: "2.99"
 # Fallback rating shown before the live App Store fetch resolves (JS overwrites these).
 app_rating: "4.6"
 app_rating_count: "1,221"
+# Lifetime App Store downloads. Not in the iTunes lookup API, so update by hand.
+# This is DOWNLOADS, not ratings - do not use app_rating_count to describe users.
+app_downloads: "92,100"
+# Note: _pages/learn/light-meter-app-vs-sekonic.md repeats these figures inside an
+# faqs: block. Front matter is YAML, not Liquid, so update that one by hand too.
 app_version: "7.0.1"
 enable_smart_app_banner: true
 

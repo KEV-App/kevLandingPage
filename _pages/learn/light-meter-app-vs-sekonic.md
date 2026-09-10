@@ -17,7 +17,7 @@ faqs:
   - q: "Why is a Sekonic so expensive?"
     a: "Sekonic meters use specialised photodetectors, optical filters and calibrated spectrometers. They are precision instruments built for film and high-end cinema where colour accuracy is non-negotiable. The Sekonic C-700R-U SpectroMaster retails around $1,500."
   - q: "What's the best free or cheap light meter for iPhone?"
-    a: "There is no truly accurate free light meter on the App Store - most free apps are inaccurate. KEV is a one-time purchase ($2.99), calibrated against a Sekonic SpectroMaster, and is rated 4.5★ by 1,000+ users. For exposure metering, Cine Meter II and Lightme are also reputable."
+    a: "There is no truly accurate free light meter on the App Store - most free apps are inaccurate. KEV is a one-time purchase ($2.99), calibrated against a Sekonic SpectroMaster, and is rated 4.6★ from 1,200+ App Store ratings on 92,000+ downloads. For exposure metering, Cine Meter II and Lightme are also reputable."
 related:
   - { url: "/learn/how-to-measure-color-temperature-iphone/", kicker: "How-to", title: "How to measure color temperature with your iPhone" }
   - { url: "/learn/how-to-set-white-balance-camera/", kicker: "How-to", title: "How to set white balance on a DSLR or cinema camera" }
