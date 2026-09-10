@@ -70,8 +70,64 @@
 }
 .nav-links a:hover { color: var(--text); }
 .nav-links .btn { font-size: 15px; padding: 9px 18px; }
+
+// Mobile menu button - hidden on desktop, where .nav-links is the row itself
+.nav-toggle {
+	display: none;
+	background: none;
+	border: 1px solid var(--border);
+	border-radius: 12px;
+	padding: 9px 10px;
+	cursor: pointer;
+	line-height: 0;
+}
+.nav-bars { display: inline-block; width: 20px; }
+.nav-bars i {
+	display: block;
+	height: 2px;
+	border-radius: 2px;
+	background: var(--text);
+	transition: transform .2s ease, opacity .2s ease;
+}
+.nav-bars i + i { margin-top: 5px; }
+.nav-toggle[aria-expanded="true"] .nav-bars i:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.nav-toggle[aria-expanded="true"] .nav-bars i:nth-child(2) { opacity: 0; }
+.nav-toggle[aria-expanded="true"] .nav-bars i:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
 @media (max-width: 760px) {
-	.nav-links a:not(.btn) { display: none; }
+	.nav-inner { position: relative; }
+	.nav-toggle { display: inline-block; }
+
+	// Was: display:none with no replacement, which left phones - 59% of traffic -
+	// with no route to /learn/, /changelog/ or /privacy/ at all.
+	.nav-links {
+		display: none;
+		position: absolute;
+		top: calc(100% + 12px);
+		right: 0;
+		left: 0;
+		flex-direction: column;
+		align-items: stretch;
+		gap: 0;
+		padding: 8px;
+		background: var(--bg);
+		border: 1px solid var(--border);
+		border-radius: var(--radius-sm);
+		box-shadow: var(--shadow-lg);
+		z-index: 60;
+	}
+	.nav-links.is-open { display: flex; }
+	.nav-links a {
+		padding: 13px 14px;
+		border-radius: 10px;
+		color: var(--text);
+	}
+	.nav-links a + a { border-top: 1px solid var(--border); }
+	.nav-links a:active { background: var(--surface); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.nav-bars i { transition: none; }
 }
 
 // ---------- Hero ----------
@@ -906,6 +962,90 @@
 	display: flex; justify-content: space-between;
 	font-size: 12px; font-weight: 700; color: var(--muted);
 }
+
+.art-body .art-fig {
+	margin: 34px 0;
+	// Diagrams run wider than the 720px measure - let them breathe on desktop.
+	width: 100%;
+	max-width: 860px;
+	margin-left: 50%;
+	transform: translateX(-50%);
+	overflow-x: auto;
+}
+.art-body .art-fig svg {
+	display: block;
+	width: 100%;
+	min-width: 520px;
+	height: auto;
+	background: var(--bg);
+	border: 1px solid var(--border);
+	border-radius: var(--radius-sm);
+	padding: 10px;
+}
+.art-body .art-fig figcaption {
+	margin-top: 12px;
+	font-size: 14px;
+	line-height: 1.55;
+	color: var(--muted);
+}
+@media (max-width: 900px) {
+	.art-body .art-fig { max-width: 100%; margin-left: 0; transform: none; }
+}
+
+.notfound { max-width: 720px; margin: 0 auto; padding: 40px 0 24px; text-align: center; }
+.notfound-code {
+	display: inline-block;
+	font-size: 15px;
+	font-weight: 800;
+	letter-spacing: 0.14em;
+	color: var(--muted);
+}
+.notfound h1 { font-size: clamp(30px, 5vw, 42px); letter-spacing: -0.02em; margin: 10px 0 12px; }
+.notfound > p { color: var(--muted); font-size: 17px; line-height: 1.55; }
+.notfound-links {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 14px;
+	margin: 34px 0 28px;
+	text-align: left;
+}
+.notfound-links a {
+	display: block;
+	padding: 18px 20px;
+	border: 1px solid var(--border);
+	border-radius: var(--radius-sm);
+	background: var(--bg);
+	transition: transform .18s ease, box-shadow .18s ease;
+}
+.notfound-links a:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+.notfound-links h3 { font-size: 16px; margin-bottom: 4px; color: var(--text); }
+.notfound-links p { font-size: 14px; color: var(--muted); line-height: 1.5; }
+.notfound-help { font-size: 15px; color: var(--muted); }
+@media (max-width: 620px) { .notfound-links { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .notfound-links a { transition: none; } }
+
+.art-author {
+	max-width: 760px;
+	margin: 48px auto 0;
+	padding: 20px 22px;
+	display: flex;
+	gap: 16px;
+	align-items: flex-start;
+	background: var(--surface);
+	border: 1px solid var(--border);
+	border-radius: var(--radius-sm);
+}
+.art-author img { border-radius: 12px; flex: 0 0 auto; }
+.art-author-label {
+	font-size: 12px;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	font-weight: 800;
+	color: var(--muted);
+}
+.art-author h3 { font-size: 18px; margin: 2px 0 6px; }
+.art-author p { color: var(--muted); font-size: 14.5px; line-height: 1.55; }
+@media (max-width: 560px) { .art-author { flex-direction: column; } }
 
 .art-faq { max-width: 760px; margin: 56px auto 0; }
 .art-faq h2 { font-size: 22px; margin-bottom: 18px; }

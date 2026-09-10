@@ -4,7 +4,13 @@
 			<img src="{{ '/assets/favicon/favicon-96x96.png' | relative_url }}" alt="{{ site.app_name }} app icon" width="36" height="36">
 			<span>KEV</span>
 		</a>
-		<div class="nav-links">
+
+		<button type="button" class="nav-toggle" id="navToggle"
+			aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
+			<span class="nav-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+		</button>
+
+		<div class="nav-links" id="navLinks">
 			<a href="{{ '/#features' | relative_url }}" target="_self">Features</a>
 			<a href="{{ '/#reviews' | relative_url }}" target="_self">Reviews</a>
 			<a href="{{ '/#how' | relative_url }}" target="_self">How it works</a>
@@ -15,3 +21,36 @@
 		</div>
 	</div>
 </nav>
+
+<script>
+	(function () {
+		var btn = document.getElementById('navToggle');
+		var panel = document.getElementById('navLinks');
+		if (!btn || !panel) return;
+
+		function setOpen(open) {
+			btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+			panel.classList.toggle('is-open', open);
+			document.body.classList.toggle('nav-open', open);
+		}
+
+		btn.addEventListener('click', function () {
+			setOpen(btn.getAttribute('aria-expanded') !== 'true');
+		});
+
+		// Close after choosing a destination, including same-page anchors.
+		panel.addEventListener('click', function (e) {
+			if (e.target.closest('a')) setOpen(false);
+		});
+
+		document.addEventListener('keydown', function (e) {
+			if (e.key === 'Escape') setOpen(false);
+		});
+
+		// Leaving the mobile breakpoint must not strand the panel in an open state.
+		var mq = window.matchMedia('(min-width: 761px)');
+		(mq.addEventListener ? mq.addEventListener.bind(mq, 'change') : mq.addListener.bind(mq))(function () {
+			if (mq.matches) setOpen(false);
+		});
+	})();
+</script>
