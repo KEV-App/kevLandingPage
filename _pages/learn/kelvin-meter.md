@@ -5,6 +5,7 @@ title: "What is a Kelvin meter? (And how to use your phone as one)"
 seo_title: "Kelvin Meter: What It Is & How to Use One | KEV"
 kicker: "Reference"
 summary: "A Kelvin meter reads the colour temperature of light so you can dial it straight into a camera. What they cost, how they differ from a light meter, and how a phone does the same job."
+image: "/assets/og/kelvin-meter.png"
 published: 2026-09-10
 updated: 2026-09-10
 read_time: 7
@@ -38,6 +39,7 @@ faqs:
 related:
   - { url: "/learn/what-does-5500k-mean/", kicker: "Reference", title: "What does 5500K mean? The Kelvin scale explained" }
   - { url: "/learn/light-meter-app-vs-sekonic/", kicker: "Comparison", title: "Light meter app vs Sekonic: do you still need hardware?" }
+  - { url: "/learn/color-temperature-chart/", kicker: "Reference", title: "Colour temperature chart: every common light source" }
 ---
 
 A **Kelvin meter** is an instrument that tells you the colour of the light you are standing in, as a number. Point it at a light source, read something like `3180K`, type `3180` into your camera, and white things in the shot render white. That is the whole job.
@@ -59,6 +61,8 @@ These get used interchangeably and they measure completely different things.
 A light meter will happily tell you a perfectly exposed frame is a perfectly exposed frame while everyone in it looks jaundiced. Exposure and colour are separate problems and they need separate readings.
 
 **[KEV]({{ site.appstore_link }}) is a colour meter**: it reports Kelvin and magenta/green tint, not exposure.
+
+{% include diagrams/meter-types.svg %}
 
 ## What a Kelvin meter actually measures
 

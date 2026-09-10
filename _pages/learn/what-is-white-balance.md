@@ -4,6 +4,7 @@ permalink: /learn/what-is-white-balance/
 title: "What is white balance? A filmmaker's guide"
 kicker: "Basics"
 summary: "White balance, plainly explained. What it actually does, why Auto WB fails, and how to set it correctly for video and photography."
+image: "/assets/og/what-is-white-balance.png"
 published: 2026-06-01
 updated: 2026-06-09
 read_time: 6
@@ -19,6 +20,7 @@ faqs:
 related:
   - { url: "/learn/what-does-5500k-mean/", kicker: "Reference", title: "What does 5500K mean? The Kelvin scale explained" }
   - { url: "/learn/how-to-set-white-balance-camera/", kicker: "How-to", title: "How to set white balance on a DSLR or cinema camera" }
+  - { url: "/learn/fix-green-tint-video/", kicker: "Troubleshooting", title: "How to fix a green tint in video and photos" }
 ---
 
 **White balance** is the single camera setting that decides whether the people in your shot look like real humans or boiled lobsters. It's also the setting most easily ruined by Auto mode. Here's what it does, why it matters, and how to set it on purpose.
@@ -50,6 +52,8 @@ In numbers, white balance is expressed in **Kelvin (K)** - the colour temperatur
 | Open shade, blue hour | 7000K+ |
 
 When the camera is set to **5500K**, it's expecting daylight. If the actual light is tungsten (3200K), the sensor will record everything as too orange and the camera does nothing to fix it.
+
+{% include diagrams/wb-mismatch.svg %}
 
 ## Why Auto White Balance fails on set
 

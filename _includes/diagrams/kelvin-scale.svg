@@ -1,0 +1,44 @@
+<figure class="art-fig">
+<svg viewBox="0 0 1000 240" role="img" xmlns="http://www.w3.org/2000/svg"
+     aria-label="The Kelvin scale from 1800K to 10000K, with candle flame at 1800K, tungsten at 3200K, fluorescent at 4000K, midday sun at 5500K, overcast at 6500K, open shade at 7500K and deep blue sky at 10000K.">
+  <defs>
+    <linearGradient id="kelvGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#e23b2f"/><stop offset="9%"  stop-color="#ee5f22"/>
+      <stop offset="17%"  stop-color="#f4901f"/><stop offset="30%" stop-color="#f6c33d"/>
+      <stop offset="40%"  stop-color="#fae08a"/><stop offset="45%" stop-color="#ffffff"/>
+      <stop offset="58%"  stop-color="#dbeaf7"/><stop offset="72%" stop-color="#a7d3f0"/>
+      <stop offset="86%"  stop-color="#6fb4e6"/><stop offset="100%" stop-color="#4a9fdc"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="60" y="96" width="880" height="34" rx="6" fill="url(#kelvGrad)"/>
+  <rect x="60" y="96" width="880" height="34" rx="6" fill="none" stroke="var(--border)"/>
+
+  <g stroke="var(--muted)" stroke-width="1.5">
+    <line x1="60"  y1="130" x2="60"  y2="146"/><line x1="167" y1="130" x2="167" y2="146"/>
+    <line x1="210" y1="88"  x2="210" y2="96"/> <line x1="296" y1="130" x2="296" y2="146"/>
+    <line x1="457" y1="80"  x2="457" y2="96"/> <line x1="565" y1="130" x2="565" y2="146"/>
+    <line x1="672" y1="88"  x2="672" y2="96"/> <line x1="940" y1="130" x2="940" y2="146"/>
+  </g>
+
+  <g font-size="15" font-weight="700" fill="var(--text)" text-anchor="middle">
+    <text x="60"  y="168">1800K</text><text x="167" y="168">2800K</text>
+    <text x="296" y="168">4000K</text><text x="565" y="168">6500K</text>
+    <text x="940" y="168">10000K</text>
+    <text x="210" y="76">3200K</text><text x="672" y="76">7500K</text>
+    <text x="457" y="66" font-size="19">5500K</text>
+  </g>
+  <g font-size="13.5" fill="var(--muted)" text-anchor="middle">
+    <text x="60"  y="188">candle</text><text x="167" y="188">soft white</text>
+    <text x="296" y="188">fluorescent</text><text x="565" y="188">overcast</text>
+    <text x="940" y="188">blue sky</text>
+    <text x="210" y="58">tungsten</text><text x="672" y="58">open shade</text>
+    <text x="457" y="44" font-weight="700" fill="var(--text)">midday sun / flash / daylight LED</text>
+  </g>
+
+  <text x="60"  y="218" font-size="14" font-weight="700" fill="#c8501c">WARM</text>
+  <text x="940" y="218" font-size="14" font-weight="700" fill="#2c7fbe" text-anchor="end">COOL</text>
+  <text x="500" y="218" font-size="13" fill="var(--muted)" text-anchor="middle">lower Kelvin = warmer light, higher Kelvin = cooler light</text>
+</svg>
+<figcaption>The scale is linear in Kelvin. Note how much of it sits above 5500K - "cool" covers a far wider numeric range than "warm".</figcaption>
+</figure>

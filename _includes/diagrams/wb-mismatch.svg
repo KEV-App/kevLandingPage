@@ -1,0 +1,48 @@
+<figure class="art-fig">
+<svg viewBox="0 0 1000 400" role="img" xmlns="http://www.w3.org/2000/svg"
+     aria-label="A grid showing what a white shirt looks like when the camera's white balance setting does not match the actual light. Matching settings render neutral; setting the camera above the light warms the image, setting it below cools the image.">
+  <text x="30" y="34" font-size="15" font-weight="700" fill="var(--text)">Camera set to</text>
+  <text x="500" y="34" font-size="15" font-weight="700" fill="var(--text)" text-anchor="middle">Light actually is</text>
+
+  <g font-size="15" font-weight="700" fill="var(--text)" text-anchor="middle">
+    <text x="330" y="72">3200K tungsten</text>
+    <text x="570" y="72">5500K daylight</text>
+    <text x="810" y="72">6500K overcast</text>
+  </g>
+
+  <g font-size="15" font-weight="700" fill="var(--text)" text-anchor="end">
+    <text x="200" y="140">3200K</text>
+    <text x="200" y="250">5500K</text>
+    <text x="200" y="360">6500K</text>
+  </g>
+
+  <g stroke="var(--border)" stroke-width="1">
+    <rect x="240" y="92"  width="180" height="86" rx="8" fill="#f6f6f4"/>
+    <rect x="480" y="92"  width="180" height="86" rx="8" fill="#8fbde8"/>
+    <rect x="720" y="92"  width="180" height="86" rx="8" fill="#6ba8de"/>
+
+    <rect x="240" y="202" width="180" height="86" rx="8" fill="#e8a459"/>
+    <rect x="480" y="202" width="180" height="86" rx="8" fill="#f6f6f4"/>
+    <rect x="720" y="202" width="180" height="86" rx="8" fill="#bcd8f0"/>
+
+    <rect x="240" y="312" width="180" height="86" rx="8" fill="#dd8b39"/>
+    <rect x="480" y="312" width="180" height="86" rx="8" fill="#f5d9b6"/>
+    <rect x="720" y="312" width="180" height="86" rx="8" fill="#f6f6f4"/>
+  </g>
+
+  <g font-size="14" font-weight="600" text-anchor="middle">
+    <text x="330" y="142" fill="#4a5560">neutral</text>
+    <text x="570" y="142" fill="#123a5e">strongly blue</text>
+    <text x="810" y="142" fill="#0f3355">very blue</text>
+
+    <text x="330" y="252" fill="#5a3410">strongly orange</text>
+    <text x="570" y="252" fill="#4a5560">neutral</text>
+    <text x="810" y="252" fill="#22496b">slightly blue</text>
+
+    <text x="330" y="362" fill="#4d2c0c">very orange</text>
+    <text x="570" y="362" fill="#6a4413">slightly warm</text>
+    <text x="810" y="362" fill="#4a5560">neutral</text>
+  </g>
+</svg>
+<figcaption>The diagonal is correct white balance. Above it the camera is set too low and the image goes blue; below it the camera is set too high and the image goes orange. Deliberately dialling 300K high is a common way to warm skin.</figcaption>
+</figure>

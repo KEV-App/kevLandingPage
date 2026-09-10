@@ -4,6 +4,7 @@ permalink: /learn/tint-vs-kelvin/
 title: "Tint vs Kelvin: what's the difference?"
 kicker: "Explainer"
 summary: "Kelvin is only half of white balance. Tint is the other axis. Here's why green LEDs and magenta fluorescents wreck your colour - and how to fix them."
+image: "/assets/og/tint-vs-kelvin.png"
 published: 2026-06-01
 updated: 2026-06-09
 read_time: 4
@@ -19,6 +20,7 @@ faqs:
 related:
   - { url: "/learn/what-is-white-balance/", kicker: "Basics", title: "What is white balance? A filmmaker's guide" }
   - { url: "/learn/what-does-5500k-mean/", kicker: "Reference", title: "What does 5500K mean? The Kelvin scale explained" }
+  - { url: "/learn/fix-green-tint-video/", kicker: "Troubleshooting", title: "How to fix a green tint in video and photos" }
 ---
 
 When people say "white balance," they usually mean **Kelvin** - the warm/cool slider. But Kelvin is only half of the story. The other half is **tint** - the magenta/green axis. Get one right and the other wrong, and your skin tones still look bad.
@@ -33,6 +35,8 @@ Imagine a 2D plane:
 Every light source sits somewhere on this plane. A tungsten bulb is *warm and neutral tint*. A fluorescent tube is *neutral Kelvin but green tint*. A cheap LED can be *daylight Kelvin but heavy green tint*.
 
 White balance fully corrects only when both axes are right.
+
+{% include diagrams/tint-kelvin-plane.svg %}
 
 ## Why "looks green" is a tint problem
 

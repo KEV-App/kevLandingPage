@@ -1,0 +1,66 @@
+<figure class="art-fig">
+<svg viewBox="0 0 1000 620" role="img" xmlns="http://www.w3.org/2000/svg"
+     aria-label="A two-axis plot. The horizontal axis is Kelvin, warm on the left to cool on the right. The vertical axis is tint, magenta at the top and green at the bottom. Tungsten and midday sun sit near the neutral tint line; fluorescent tubes and cheap LEDs sit well below it in green; HMI and some daylight sit above it in magenta.">
+  <defs>
+    <linearGradient id="planeX" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f4901f" stop-opacity="0.13"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#4a9fdc" stop-opacity="0.13"/>
+    </linearGradient>
+    <linearGradient id="planeY" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d13fb0" stop-opacity="0.13"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#3faa62" stop-opacity="0.14"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="110" y="50" width="820" height="440" fill="url(#planeX)"/>
+  <rect x="110" y="50" width="820" height="440" fill="url(#planeY)"/>
+  <rect x="110" y="50" width="820" height="440" fill="none" stroke="var(--border)"/>
+
+  <line x1="110" y1="270" x2="930" y2="270" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="520" y1="50"  x2="520" y2="490" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+  <text x="520" y="30"  text-anchor="middle" font-size="16" font-weight="700" fill="#b0399a">MAGENTA</text>
+  <text x="520" y="524" text-anchor="middle" font-size="16" font-weight="700" fill="#2f8f52">GREEN</text>
+  <text x="96"  y="276" text-anchor="end"    font-size="16" font-weight="700" fill="#c8501c">WARM</text>
+  <text x="944" y="276" text-anchor="start"  font-size="16" font-weight="700" fill="#2c7fbe">COOL</text>
+
+  <text x="520" y="556" text-anchor="middle" font-size="14" fill="var(--muted)">Kelvin axis - what the white balance number controls</text>
+  <text x="30" y="270" text-anchor="middle" font-size="14" fill="var(--muted)" transform="rotate(-90 30 270)">Tint axis</text>
+
+  <g font-size="15" font-weight="600" fill="var(--text)">
+    <circle cx="230" cy="264" r="8" fill="#ee7b22"/>
+    <text x="248" y="269">Tungsten bulb</text>
+
+    <circle cx="545" cy="272" r="8" fill="#7d8794"/>
+    <text x="563" y="277">Midday sun</text>
+
+    <circle cx="700" cy="286" r="8" fill="#5aa9e0"/>
+    <text x="718" y="291">Open shade</text>
+
+    <circle cx="470" cy="402" r="8" fill="#3faa62"/>
+    <text x="488" y="407">Fluorescent tube</text>
+
+    <circle cx="618" cy="376" r="8" fill="#3faa62"/>
+    <text x="636" y="381">Cheap daylight LED</text>
+
+    <circle cx="300" cy="440" r="8" fill="#8a9a3f"/>
+    <text x="318" y="445">Sodium street light</text>
+
+    <circle cx="742" cy="176" r="8" fill="#c451ad"/>
+    <text x="760" y="181">HMI (cold)</text>
+
+    <circle cx="404" cy="196" r="8" fill="#c451ad"/>
+    <text x="422" y="201">Some warm LEDs</text>
+  </g>
+
+  <g font-size="13.5" fill="var(--muted)">
+    <text x="126" y="70">Kelvin correct, tint wrong - still looks sickly</text>
+    <text x="126" y="484">Both wrong - the usual mixed-practicals mess</text>
+  </g>
+
+  <rect x="110" y="576" width="820" height="0.5" fill="var(--border)"/>
+</svg>
+<figcaption>Kelvin moves a source left and right. Tint moves it up and down. A light is only neutral when it sits on both dashed lines - which is why setting Kelvin alone leaves fluorescents and cheap LEDs looking green.</figcaption>
+</figure>

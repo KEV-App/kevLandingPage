@@ -4,6 +4,7 @@ permalink: /learn/how-to-measure-color-temperature-iphone/
 title: "How to measure color temperature with your iPhone"
 kicker: "How-to"
 summary: "A step-by-step guide to metering color temperature in Kelvin using your iPhone or iPad - no external sensor required."
+image: "/assets/og/how-to-measure-color-temperature-iphone.png"
 published: 2026-06-01
 updated: 2026-06-09
 read_time: 5
@@ -30,6 +31,7 @@ related:
   - { url: "/learn/what-is-white-balance/", kicker: "Basics", title: "What is white balance? A filmmaker's guide" }
   - { url: "/learn/how-to-set-white-balance-camera/", kicker: "How-to", title: "How to set white balance on a DSLR or cinema camera" }
   - { url: "/learn/kelvin-meter/", kicker: "Reference", title: "What is a Kelvin meter? And how to use your phone as one" }
+  - { url: "/learn/best-light-meter-app-iphone/", kicker: "Comparison", title: "The best light meter apps for iPhone" }
 ---
 
 If you've ever asked **"how do I measure color temperature with my iPhone?"**, the short answer is: install a calibrated white balance meter app, point your camera, read the Kelvin number. The long answer - including which app to use, why Auto White Balance fails, and how to cross-check the reading - is below.
@@ -73,6 +75,8 @@ That's the whole kit. No grey card. No external sensor. The iPhone camera plus K
 Hold your iPhone roughly where the subject is, with the rear camera pointed back toward the camera position - that is, *the same light is hitting your iPhone as is hitting the subject*. This gives an incident-style reading.
 
 Alternatively, point the camera *at* the subject or the bounce surface (for a reflected reading). Both work; just be consistent.
+
+{% include diagrams/metering-geometry.svg %}
 
 ### 3. Read the Kelvin value
 

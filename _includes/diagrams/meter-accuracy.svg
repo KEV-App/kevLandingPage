@@ -1,0 +1,30 @@
+<figure class="art-fig">
+<svg viewBox="0 0 1000 330" role="img" xmlns="http://www.w3.org/2000/svg"
+     aria-label="Error bands around a 5500K reading. A hardware SpectroMaster spans about plus or minus 50K, a calibrated phone app 100 to 300K, and an uncalibrated free app 500 to 1500K. The band most people can perceive in a finished image is roughly plus or minus 200K.">
+  <line x1="80" y1="278" x2="960" y2="278" stroke="var(--border)"/>
+  <g font-size="13" fill="var(--muted)" text-anchor="middle">
+    <text x="520" y="302">5500K</text>
+    <text x="300" y="302">-1500K</text><text x="410" y="302">-500K</text>
+    <text x="630" y="302">+500K</text><text x="740" y="302">+1500K</text>
+  </g>
+  <line x1="520" y1="40" x2="520" y2="278" stroke="var(--text)" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="520" y="30" font-size="13.5" font-weight="700" fill="var(--text)" text-anchor="middle">true value</text>
+
+  <rect x="476" y="52" width="88" height="34" rx="6" fill="#cfe6d5" stroke="#79b088"/>
+  <text x="580" y="74" font-size="14.5" font-weight="700" fill="var(--text)">Sekonic C-700R-U</text>
+  <text x="580" y="93" font-size="13" fill="var(--muted)">about +/- 50K</text>
+
+  <rect x="454" y="118" width="132" height="34" rx="6" fill="#d7e7f6" stroke="#7fb0d8"/>
+  <text x="602" y="140" font-size="14.5" font-weight="700" fill="var(--text)">Calibrated phone app</text>
+  <text x="602" y="159" font-size="13" fill="var(--muted)">100 - 300K</text>
+
+  <rect x="355" y="184" width="330" height="34" rx="6" fill="#f7dcd3" stroke="#dda08c"/>
+  <text x="700" y="206" font-size="14.5" font-weight="700" fill="var(--text)">Uncalibrated free app</text>
+  <text x="700" y="225" font-size="13" fill="var(--muted)">500 - 1500K, and it still shows three digits</text>
+
+  <rect x="476" y="246" width="88" height="20" rx="4" fill="none" stroke="var(--text)" stroke-dasharray="4 3"/>
+  <text x="80" y="261" font-size="13" font-weight="700" fill="var(--text)">visible to the eye</text>
+  <text x="80" y="278" font-size="12.5" fill="var(--muted)">beyond about +/- 200K</text>
+</svg>
+<figcaption>The gap that decides whether a meter is usable is calibrated against uncalibrated - not hardware against phone. A calibrated phone app lands inside or near the perceptual threshold.</figcaption>
+</figure>

@@ -1,0 +1,28 @@
+<figure class="art-fig">
+<svg viewBox="0 0 1000 300" role="img" xmlns="http://www.w3.org/2000/svg"
+     aria-label="A light meter measures how much light and outputs an exposure in f-stop, shutter and ISO. A colour meter, also called a Kelvin meter, measures what colour the light is and outputs a Kelvin value and tint.">
+  <rect x="30" y="40" width="440" height="212" rx="14" fill="var(--surface)" stroke="var(--border)"/>
+  <rect x="530" y="40" width="440" height="212" rx="14" fill="#fdf3e9" stroke="#e8c39a"/>
+
+  <text x="250" y="78" font-size="18" font-weight="700" fill="var(--text)" text-anchor="middle">Light meter</text>
+  <text x="750" y="78" font-size="18" font-weight="700" fill="var(--text)" text-anchor="middle">Colour meter (Kelvin meter)</text>
+
+  <text x="250" y="108" font-size="14.5" fill="var(--muted)" text-anchor="middle">measures HOW MUCH light</text>
+  <text x="750" y="108" font-size="14.5" fill="var(--muted)" text-anchor="middle">measures WHAT COLOUR the light is</text>
+
+  <rect x="96" y="130" width="308" height="52" rx="9" fill="var(--bg)" stroke="var(--border)"/>
+  <text x="250" y="162" font-size="17" font-weight="700" fill="var(--text)" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">f/2.8 &#183; 1/50 &#183; ISO 800</text>
+
+  <rect x="596" y="130" width="308" height="52" rx="9" fill="var(--bg)" stroke="#e8c39a"/>
+  <text x="750" y="162" font-size="17" font-weight="700" fill="var(--text)" text-anchor="middle" font-family="ui-monospace, Menlo, monospace">3180K &#183; tint +4</text>
+
+  <text x="250" y="208" font-size="13.5" fill="var(--muted)" text-anchor="middle">Fixes blown highlights and muddy shadows</text>
+  <text x="250" y="230" font-size="13" fill="var(--muted)" text-anchor="middle">Sekonic L-858D and similar</text>
+
+  <text x="750" y="208" font-size="13.5" fill="var(--muted)" text-anchor="middle">Fixes orange faces and green skin</text>
+  <text x="750" y="230" font-size="13" fill="var(--muted)" text-anchor="middle">Sekonic C-700R-U, or KEV on a phone</text>
+
+  <text x="500" y="284" font-size="13.5" fill="var(--muted)" text-anchor="middle">Exposure and colour are separate problems. A perfectly exposed frame can still be the wrong colour.</text>
+</svg>
+<figcaption>Searching for a "Kelvin meter" turns up thermometers because the industry sells these as colour meters.</figcaption>
+</figure>

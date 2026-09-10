@@ -4,6 +4,7 @@ permalink: /learn/how-to-set-white-balance-camera/
 title: "How to set white balance on a DSLR or cinema camera"
 kicker: "How-to"
 summary: "Custom Kelvin, presets and grey-card workflows. How to set manual white balance on Canon, Sony, Nikon, BlackMagic and ARRI."
+image: "/assets/og/how-to-set-white-balance-camera.png"
 published: 2026-06-01
 updated: 2026-06-09
 read_time: 5
@@ -43,6 +44,8 @@ There are three ways to set white balance on a camera: a **preset** (Tungsten, D
 4. On the camera, switch WB to **K / Custom Kelvin** and enter the number.
 
 Done. That works on every modern stills, mirrorless and cinema camera.
+
+{% include diagrams/wb-workflow.svg %}
 
 ## By camera brand
 

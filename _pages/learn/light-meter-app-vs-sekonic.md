@@ -5,6 +5,7 @@ title: "Light meter app vs Sekonic: do you still need a hardware meter?"
 seo_title: "Light Meter App vs Sekonic: Do You Need Hardware? | KEV"
 kicker: "Comparison"
 summary: "Sekonic spectrometers cost $1,000-$2,500. A phone-based light meter app costs $3. Here's when each is the right call."
+image: "/assets/og/light-meter-app-vs-sekonic.png"
 published: 2026-06-01
 updated: 2026-06-09
 read_time: 5
@@ -21,6 +22,7 @@ related:
   - { url: "/learn/how-to-measure-color-temperature-iphone/", kicker: "How-to", title: "How to measure color temperature with your iPhone" }
   - { url: "/learn/how-to-set-white-balance-camera/", kicker: "How-to", title: "How to set white balance on a DSLR or cinema camera" }
   - { url: "/learn/kelvin-meter/", kicker: "Reference", title: "What is a Kelvin meter? And how to use your phone as one" }
+  - { url: "/learn/best-light-meter-app-iphone/", kicker: "Comparison", title: "The best light meter apps for iPhone" }
 ---
 
 A Sekonic C-700R-U SpectroMaster Colour Meter costs around **$1,500**. A calibrated light meter app for iPhone costs **$3**. The hardware is more accurate. The phone is in your pocket. So which one should you actually use?
@@ -123,6 +125,8 @@ None of this makes a phone meter a toy. It makes it an instrument with a known o
 For context, most people cannot see a 200K difference in a finished image without a side-by-side reference. Below about 100K it is invisible even then. That is the whole argument for phone meters: the error is real, and it usually sits under the perceptual threshold.
 
 The gap that matters is not hardware versus phone. It is **calibrated versus not**. A free light meter app that was never metered against a reference can be a thousand Kelvin out and will still display three confident digits.
+
+{% include diagrams/meter-accuracy.svg %}
 
 ## Testing any meter before you trust it
 

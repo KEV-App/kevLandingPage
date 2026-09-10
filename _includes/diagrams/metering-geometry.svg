@@ -1,0 +1,47 @@
+<figure class="art-fig">
+<svg viewBox="0 0 1000 340" role="img" xmlns="http://www.w3.org/2000/svg"
+     aria-label="Two metering positions. Incident: the phone stands at the subject with its camera pointed back toward the light. Reflected: the phone stands at the camera and points at the subject, so the reading is coloured by whatever the subject is made of.">
+  <line x1="500" y1="20" x2="500" y2="320" stroke="var(--border)" stroke-dasharray="4 5"/>
+
+  <text x="40" y="34" font-size="16" font-weight="700" fill="var(--text)">Incident - meter the light</text>
+  <text x="540" y="34" font-size="16" font-weight="700" fill="var(--text)">Reflected - meter the surface</text>
+
+  <g>
+    <circle cx="90" cy="150" r="26" fill="#f6c33d" stroke="var(--border)"/>
+    <text x="90" y="200" font-size="13" fill="var(--muted)" text-anchor="middle">light</text>
+    <path d="M120 150 H250" stroke="#f4901f" stroke-width="3" marker-end="url(#a1)"/>
+    <rect x="258" y="112" width="34" height="66" rx="7" fill="var(--surface)" stroke="var(--text)" stroke-width="2"/>
+    <circle cx="275" cy="126" r="4" fill="var(--text)"/>
+    <text x="275" y="200" font-size="13" fill="var(--muted)" text-anchor="middle">phone at subject,</text>
+    <text x="275" y="217" font-size="13" fill="var(--muted)" text-anchor="middle">camera facing the light</text>
+    <rect x="330" y="104" width="46" height="82" rx="9" fill="var(--surface-2)" stroke="var(--border)"/>
+    <text x="353" y="200" font-size="13" fill="var(--muted)" text-anchor="middle">subject</text>
+    <text x="240" y="272" font-size="14" font-weight="700" fill="#2f8f52" text-anchor="middle">Reads the light itself</text>
+    <text x="240" y="294" font-size="13" fill="var(--muted)" text-anchor="middle">Subject colour cannot skew it</text>
+  </g>
+
+  <g>
+    <circle cx="590" cy="150" r="26" fill="#f6c33d" stroke="var(--border)"/>
+    <text x="590" y="200" font-size="13" fill="var(--muted)" text-anchor="middle">light</text>
+    <rect x="700" y="104" width="46" height="82" rx="9" fill="#c0553f" stroke="var(--border)"/>
+    <text x="723" y="200" font-size="13" fill="var(--muted)" text-anchor="middle">red subject</text>
+    <path d="M618 150 H692" stroke="#f4901f" stroke-width="3" marker-end="url(#a1)"/>
+    <path d="M752 150 H860" stroke="#c0553f" stroke-width="3" marker-end="url(#a2)"/>
+    <rect x="868" y="112" width="34" height="66" rx="7" fill="var(--surface)" stroke="var(--text)" stroke-width="2"/>
+    <circle cx="885" cy="126" r="4" fill="var(--text)"/>
+    <text x="885" y="200" font-size="13" fill="var(--muted)" text-anchor="middle">phone at camera</text>
+    <text x="750" y="272" font-size="14" font-weight="700" fill="#b3521f" text-anchor="middle">Reads light + surface</text>
+    <text x="750" y="294" font-size="13" fill="var(--muted)" text-anchor="middle">A red wall drags the reading warm</text>
+  </g>
+
+  <defs>
+    <marker id="a1" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+      <path d="M0 0 L9 4.5 L0 9 z" fill="#f4901f"/>
+    </marker>
+    <marker id="a2" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+      <path d="M0 0 L9 4.5 L0 9 z" fill="#c0553f"/>
+    </marker>
+  </defs>
+</svg>
+<figcaption>Either works, as long as you are consistent. Point at the source, or at a neutral surface in the source's light - never at something strongly coloured.</figcaption>
+</figure>

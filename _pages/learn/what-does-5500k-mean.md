@@ -4,6 +4,7 @@ permalink: /learn/what-does-5500k-mean/
 title: "What does 5500K mean? The Kelvin scale, explained"
 kicker: "Reference"
 summary: "5500K is the photographer's shorthand for daylight. Here's what the Kelvin scale actually measures, and a chart of common light sources from 1800K to 10000K."
+image: "/assets/og/what-does-5500k-mean.png"
 published: 2026-06-01
 updated: 2026-06-09
 read_time: 4
@@ -20,6 +21,7 @@ related:
   - { url: "/learn/what-is-white-balance/", kicker: "Basics", title: "What is white balance? A filmmaker's guide" }
   - { url: "/learn/tint-vs-kelvin/", kicker: "Explainer", title: "Tint vs Kelvin: what's the difference?" }
   - { url: "/learn/kelvin-meter/", kicker: "Reference", title: "What is a Kelvin meter? And how to use your phone as one" }
+  - { url: "/learn/color-temperature-chart/", kicker: "Reference", title: "Colour temperature chart: every common light source" }
 ---
 
 **5500K** is photographer shorthand for *neutral daylight*. It's the colour temperature of midday sun on a clear day, and the value most flashes, LED panels and HMI bulbs are tuned to. When you see "5500K" on a strobe box, that's why.
@@ -32,10 +34,7 @@ The Kelvin scale measures **colour temperature** - the colour of light a black o
 
 For photographers and filmmakers, lower Kelvin = warmer light, higher Kelvin = cooler light.
 
-<div class="kelvin-scale">
-	<div class="bar"></div>
-	<div class="labels"><span>2800K</span><span>4000K</span><span>5500K</span><span>6500K+</span></div>
-</div>
+{% include diagrams/kelvin-scale.svg %}
 
 ## Common Kelvin values
 
