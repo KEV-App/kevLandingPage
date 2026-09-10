@@ -22,10 +22,6 @@ keywords: >-
   色温度, ホワイトバランス, 露光メーター, スペクトロメーター,
   баланс белого, цветовая температура, fotómetro, temperatura de color
 
-# Locales we target in stores (used for hreflang + OG alternates)
-hreflangs: ["en", "zh-Hans", "zh-Hant", "ja", "ru", "es"]
-og_locales: ["zh_CN", "zh_TW", "ja_JP", "ru_RU", "es_ES"]
-
 # --- App info (static for fast load + indexable content) ---
 ios_app_id: 1494197457
 app_name: "White Balance Meter AI - KEV"
