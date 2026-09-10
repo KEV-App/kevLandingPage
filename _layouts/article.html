@@ -47,6 +47,8 @@
 			</section>
 			{% endif %}
 
+			{% include author-box.html %}
+
 			<aside class="art-cta">
 				<div class="art-cta-inner">
 					<img src="{{ '/assets/favicon/web-app-manifest-192x192.png' | relative_url }}" alt="{{ site.app_name }} app icon" width="64" height="64" loading="lazy" decoding="async">
@@ -85,10 +87,10 @@
 		"@type": "Article",
 		"headline": {{ page.title | jsonify }},
 		"description": {{ page.summary | default: page.title | jsonify }},
-		"image": "{{ site.og_image | absolute_url }}",
+		"image": "{{ page.image | default: site.og_image | absolute_url }}",
 		"datePublished": "{{ page.published | default: '2026-06-01' | date: '%Y-%m-%dT00:00:00+00:00' }}",
 		"dateModified": "{{ page.updated | default: page.published | default: '2026-06-01' | date: '%Y-%m-%dT00:00:00+00:00' }}",
-		"author": { "@type": "Person", "name": "{{ site.your_name }}" },
+		"author": { "@type": "Person", "name": "{{ site.your_name }}", "url": "{{ '/about/' | absolute_url }}" },
 		"publisher": { "@type": "Organization", "name": "KEV",
 			"logo": { "@type": "ImageObject", "url": "{{ site.app_icon }}" } },
 		"mainEntityOfPage": "{{ page.url | absolute_url }}"

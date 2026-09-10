@@ -5,6 +5,7 @@ seo_title: "White Balance, Kelvin & Light Meter Guides | KEV"
 include_in_header: false
 permalink: /learn/
 description: "Plain-English guides on white balance, color temperature, the Kelvin scale, tint and using your iPhone as a light meter."
+image: "/assets/og/learn.png"
 ---
 
 <section class="section" style="padding: 24px 0 80px;">
@@ -51,6 +52,24 @@ description: "Plain-English guides on white balance, color temperature, the Kelv
 				<p>Why green LEDs and magenta fluorescents wreck colour - and why tint matters as much as Kelvin.</p>
 				<span class="read">Read guide →</span>
 			</a>
+			<a class="learn-card" href="/learn/fix-green-tint-video/" target="_self">
+				<span class="kicker">Troubleshooting</span>
+				<h3>How to fix a green tint in video and photos</h3>
+				<p>Why Kelvin never removes it, which light is causing it, and what to do when the footage is already shot.</p>
+				<span class="read">Read guide &rarr;</span>
+			</a>
+			<a class="learn-card" href="/learn/color-temperature-chart/" target="_self">
+				<span class="kicker">Reference</span>
+				<h3>Colour temperature chart: every common light source</h3>
+				<p>Candle flame to blue sky in Kelvin, split by household, film fixtures and daylight through the day.</p>
+				<span class="read">Read guide &rarr;</span>
+			</a>
+			<a class="learn-card" href="/learn/best-light-meter-app-iphone/" target="_self">
+				<span class="kicker">Comparison</span>
+				<h3>The best light meter apps for iPhone</h3>
+				<p>Exposure meters and colour meters are different tools. Which is which, and how to test one before trusting it.</p>
+				<span class="read">Read guide &rarr;</span>
+			</a>
 			<a class="learn-card" href="/learn/light-meter-app-vs-sekonic/" target="_self">
 				<span class="kicker">Comparison</span>
 				<h3>Light meter app vs Sekonic: do you still need hardware?</h3>
@@ -60,3 +79,27 @@ description: "Plain-English guides on white balance, color temperature, the Kelv
 		</div>
 	</div>
 </section>
+
+<script type="application/ld+json">
+{
+	"@context": "https://schema.org",
+	"@type": "CollectionPage",
+	"name": "KEV Learn - white balance, Kelvin and light meter guides",
+	"description": {{ page.description | jsonify }},
+	"url": "{{ page.url | absolute_url }}",
+	"isPartOf": { "@id": "{{ '/#website' | absolute_url }}" },
+	"mainEntity": {
+		"@type": "ItemList",
+		"itemListOrder": "https://schema.org/ItemListUnordered",
+		"numberOfItems": 10,
+		"itemListElement": [
+			{% assign guides = site.pages | where_exp: "p", "p.layout == 'article'" | sort: "title" %}
+			{% for g in guides %}
+			{ "@type": "ListItem", "position": {{ forloop.index }},
+			  "url": "{{ g.url | absolute_url }}",
+			  "name": {{ g.title | jsonify }} }{% unless forloop.last %},{% endunless %}
+			{% endfor %}
+		]
+	}
+}
+</script>
