@@ -1,6 +1,8 @@
 ---
 layout: page
 title: What's New
+seo_title: "What's New in KEV - Release Notes & Version History"
+description: "Every KEV release, in order. New meters, accuracy improvements, Apple Watch updates and bug fixes for the iPhone white balance meter."
 include_in_header: true
 ---
 

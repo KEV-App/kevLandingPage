@@ -2,7 +2,7 @@
 # Article layout - Article + FAQPage + HowTo schema for AI Overviews
 ---
 <!DOCTYPE html>
-<html lang="en-us">
+<html lang="en">
 
 {% include head.html %}
 
@@ -33,9 +33,23 @@
 				{{ content }}
 			</article>
 
+			{% if page.faqs %}
+			<section class="art-faq" id="faq">
+				<h2>Frequently asked questions</h2>
+				<div class="faq">
+					{% for q in page.faqs %}
+					<details>
+						<summary>{{ q.q }}</summary>
+						<p>{{ q.a }}</p>
+					</details>
+					{% endfor %}
+				</div>
+			</section>
+			{% endif %}
+
 			<aside class="art-cta">
 				<div class="art-cta-inner">
-					<img src="{{ site.app_icon }}" alt="{{ site.app_name }}" width="64" height="64">
+					<img src="{{ '/assets/favicon/web-app-manifest-192x192.png' | relative_url }}" alt="{{ site.app_name }} app icon" width="64" height="64" loading="lazy" decoding="async">
 					<div>
 						<h3>Try KEV — White Balance Meter for iPhone</h3>
 						<p>Real-time color temperature in Kelvin. Calibrated against a Sekonic SpectroMaster.</p>
@@ -71,13 +85,25 @@
 		"@type": "Article",
 		"headline": {{ page.title | jsonify }},
 		"description": {{ page.summary | default: page.title | jsonify }},
-		"image": "{{ site.app_icon }}",
+		"image": "{{ site.og_image | absolute_url }}",
 		"datePublished": "{{ page.published | default: '2026-06-01' | date: '%Y-%m-%dT00:00:00+00:00' }}",
 		"dateModified": "{{ page.updated | default: page.published | default: '2026-06-01' | date: '%Y-%m-%dT00:00:00+00:00' }}",
 		"author": { "@type": "Person", "name": "{{ site.your_name }}" },
 		"publisher": { "@type": "Organization", "name": "KEV",
 			"logo": { "@type": "ImageObject", "url": "{{ site.app_icon }}" } },
 		"mainEntityOfPage": "{{ page.url | absolute_url }}"
+	}
+	</script>
+
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "BreadcrumbList",
+		"itemListElement": [
+			{ "@type": "ListItem", "position": 1, "name": "KEV", "item": "{{ '/' | absolute_url }}" },
+			{ "@type": "ListItem", "position": 2, "name": "Learn", "item": "{{ '/learn/' | absolute_url }}" },
+			{ "@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }}, "item": "{{ page.url | absolute_url }}" }
+		]
 	}
 	</script>
 

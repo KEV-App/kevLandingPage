@@ -1,6 +1,8 @@
 ---
 layout: page
 title: Privacy Policy
+seo_title: "Privacy Policy | KEV White Balance Meter"
+description: "KEV processes camera frames on-device and collects no personal data. Read the full privacy policy for the KEV white balance meter app."
 include_in_header: false
 ---
 <p>Effective date: January 08, 2020</p>
