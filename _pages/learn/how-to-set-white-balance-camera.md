@@ -70,6 +70,62 @@ Done. That works on every modern stills, mirrorless and cinema camera.
 - **Menu → Image → White Balance**. Enter Kelvin and CC.
 - Three slots (CC, MM) for fast preset recall.
 
+### Fujifilm (X-T5, X-H2, X-S20, GFX)
+
+- Press **WB** on the Q menu or the drive dial, scroll past the presets to **K**, then set the value with the command dial.
+- Push right into the shift grid for the red/blue and green/magenta axes. Fujifilm's tint control is a two-axis pad rather than a single number.
+
+### Panasonic (GH6, GH7, S5 II, BS1H)
+
+- **WB button &rarr; scroll to K1-K4 &rarr;** press up to open the Kelvin entry, then dial the value.
+- Four separate Kelvin slots, which is unusually convenient: store the key, the practicals, the exterior and a backup rather than re-entering between setups.
+
+### RED (Komodo, V-Raptor)
+
+- **Menu &rarr; Image &rarr; Color Temp**, entered in Kelvin with a separate Tint field.
+- RED records RAW, so this is metadata rather than baked in - but set it correctly anyway so the on-set monitor and everyone's dailies match.
+
+## Kelvin by situation - a starting table
+
+Presets round to the nearest cliche. These are closer, and they are still only starting points until you meter.
+
+| Scene | Start at | Then |
+|---|---|---|
+| Midday sun | 5500K | Watch for green bounce off grass |
+| Overcast | 6500K | Warm 200K if skin looks flat |
+| Open shade | 7000 - 7500K | Cooler than it looks to the eye |
+| Golden hour | 4500K falling to 3200K | Re-meter every few minutes |
+| Tungsten interior | 2900 - 3200K | Dimmed bulbs drop several hundred K |
+| Fluorescent office | 4000 - 4500K | Add magenta tint; Kelvin alone will not fix it |
+| Daylight LED panel | 5500K | Check tint - cheap panels skew green |
+| Mixed window + interior | Meter the key | Gel one source or accept the split |
+| Night exterior, sodium | 2000 - 2500K | Barely correctable; consider embracing it |
+| Concert / stage wash | Lock manual | Coloured light makes AWB meaningless |
+
+## Setting white balance for log and RAW
+
+The rule changes depending on what the camera writes to the card.
+
+**Camera RAW (RED, BRAW, ProRes RAW, ARRIRAW, stills RAW).** White balance is metadata. Change it in post at no cost. Still set it correctly, because the on-set monitor, the director's judgement and everyone's dailies run on it.
+
+**Log (S-Log3, C-Log, V-Log, F-Log, Log3G10).** White balance is **baked in**. Log is a gamma curve, not a raw sensor dump. A wrong Kelvin in a log file is a real correction with real cost, and log's compressed highlights make a badly clipped channel harder to recover than in Rec.709.
+
+**Standard Rec.709 / H.264 / H.265.** Baked in and the least forgiving of all. Get it right in camera.
+
+The frequent mistake is treating log like RAW. Shooting S-Log3 does not mean white balance is a post decision - it means the shot is flat, and flat is not the same as recoverable.
+
+## Matching a second camera
+
+Same Kelvin on two bodies does not give the same image. Sensor colour science differs enough between manufacturers to be visible on a cut.
+
+1. Meter once with [KEV]({{ site.appstore_link }}). One reading serves both cameras.
+2. Enter the identical Kelvin and tint on each.
+3. Shoot the **same grey card, in the same light, back to back** on both.
+4. Compare on a waveform or vectorscope. Camera LCDs are not calibrated enough for this.
+5. Offset whichever body reads warm or green in-camera, and note the offset on camera tape so it survives a battery swap.
+
+A mixed A-cam and B-cam from different manufacturers frequently needs 100 - 200K of offset to match visually. Find it once at the top of the day rather than discovering it in the edit.
+
 ## When to use a grey card instead
 
 The "custom WB from a card" workflow:

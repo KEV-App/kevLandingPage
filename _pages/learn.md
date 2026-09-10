@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Learn
+seo_title: "White Balance, Kelvin & Light Meter Guides | KEV"
 include_in_header: false
 permalink: /learn/
 description: "Plain-English guides on white balance, color temperature, the Kelvin scale, tint and using your iPhone as a light meter."
@@ -25,6 +26,12 @@ description: "Plain-English guides on white balance, color temperature, the Kelv
 				<h3>What is white balance? A filmmaker's guide</h3>
 				<p>What white balance actually does, why Auto WB fails on set, and how to nail it in-camera.</p>
 				<span class="read">Read guide →</span>
+			</a>
+			<a class="learn-card" href="/learn/kelvin-meter/" target="_self">
+				<span class="kicker">Reference</span>
+				<h3>What is a Kelvin meter? And how to use your phone as one</h3>
+				<p>Colour meters vs light meters, what the hardware costs, and how to meter a room with mismatched sources.</p>
+				<span class="read">Read guide &rarr;</span>
 			</a>
 			<a class="learn-card" href="/learn/what-does-5500k-mean/" target="_self">
 				<span class="kicker">Reference</span>

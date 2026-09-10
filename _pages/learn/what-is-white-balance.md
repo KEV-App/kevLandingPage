@@ -83,6 +83,63 @@ Kelvin is only half the story. The other axis is **tint** - the magenta/green sh
 
 [Read more: tint vs Kelvin →](/learn/tint-vs-kelvin/)
 
+## "I shoot RAW, so it doesn't matter" - mostly wrong
+
+This is the most common misconception about white balance, and it is half true.
+
+In a RAW file, the white balance you set is stored as **metadata**. The sensor data underneath is untouched, so you can slide Kelvin anywhere in Lightroom, Capture One or Resolve afterwards with no quality penalty. That part is real.
+
+Here is what it does not save you from:
+
+- **Video.** Almost nobody shoots RAW video. ProRes, H.264, H.265 and most log formats bake white balance into the file. Get it wrong and you are correcting an already-processed image.
+- **Consistency.** Fixing one frame is trivial. Fixing 400 frames that each drifted a little because AWB was on is a colour-matching job, not a slider move.
+- **Your judgement on set.** If the monitor is 800K off, you light to the wrong reference. Contrast and gel choices get made against a false image.
+- **Tint.** RAW converters give you a tint slider, but you have to know what neutral was. Nothing in the file records what the light actually did.
+- **Clipping.** A badly wrong white balance can push one channel into clipping before the others. Blue skies under a tungsten setting are the usual casualty, and no slider brings a clipped channel back.
+
+Shoot RAW *and* set white balance properly. The RAW file is insurance, not a substitute.
+
+## White balance by situation
+
+| Scene | Start at | Watch for |
+|---|---|---|
+| Midday sun | 5500K | Skin picks up green from grass and foliage bounce |
+| Overcast | 6500K | Flat light; warming slightly reads as more flattering |
+| Open shade | 7000 - 7500K | Lit by blue sky, much cooler than people expect |
+| Golden hour | 3200 - 4500K, falling fast | Re-meter every few minutes or the look drifts |
+| Blue hour | 8000K+ | Setting it "correctly" removes the blue you came for |
+| Tungsten interior | 2800 - 3200K | Bulbs vary; a dimmed bulb drops several hundred K |
+| Fluorescent office | 4000 - 4500K | Heavy green tint - Kelvin alone will not fix it |
+| Mixed window and interior | Meter the key | A 4000K spread is normal; gel or accept one skewing |
+| Snow | 6000 - 7000K | Snow is a giant blue-sky reflector; auto goes cold |
+| Concert / stage | Locked, manual | Coloured wash lights make AWB useless |
+
+These are starting points, not answers. The reason to [meter](/learn/how-to-measure-color-temperature-iphone/) is that the actual number in the actual room is routinely several hundred Kelvin off the textbook value.
+
+## Warming and cooling on purpose
+
+Correct white balance renders neutrals neutral. That is a technical target, not always an aesthetic one.
+
+Once you have the metered number, deliberate offsets become repeatable:
+
+- **+200 to +400K** over metered: warms skin, flatters most people, reads as sunlight even indoors.
+- **-200 to -400K**: cools the image, useful for night interiors, moonlight and anything meant to feel clinical.
+- **Split the difference in mixed light**: with a 3200K key and a 5600K window, setting 4200K leaves the key gently warm and the window gently cool - often more pleasant than neutralising either.
+
+The point is that a deliberate offset from a known value is a look you can reproduce tomorrow. An unknown offset from an unknown value is just a mistake you happened to like.
+
+## Getting two cameras to match
+
+Multi-camera work is where white balance stops being cosmetic. Two bodies on Auto WB will not match, and no amount of grading fully rescues them.
+
+1. Meter the key once.
+2. Enter the same Kelvin and the same tint on both bodies manually.
+3. Shoot the same grey card on both, back to back, at the head of the card.
+4. Compare the two on a waveform or vectorscope, not by eye on the camera screen.
+5. If one body reads consistently warm, offset it in-camera rather than fixing it later - Canon and Sony sensors genuinely differ at the same nominal Kelvin.
+
+That grey card frame at the head of every setup costs five seconds and is the single most useful thing you can hand a colourist.
+
 ## A working setup
 
 1. Switch your camera off Auto WB.
