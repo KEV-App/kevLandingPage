@@ -562,42 +562,9 @@
 			els.forEach(function (e) { io.observe(e); });
 		})();
 
-		// Live App Store ratings — sum userRatingCount across storefronts (JSONP), weighted average.
-		(function () {
-			var APP = {{ site.ios_app_id }};
-			var KEY = 'kev_ratings_v1', TTL = 43200000; // 12h
-			var countries = ('us cn gb ca au jp kr de fr it es ru br in nl mx tw hk sg th id ph vn se ch pl tr ua sa ae at be dk no fi pt cz gr il nz za ie ro hu cl ar co pe kw qa eg ma lk pk bd kz lt lv ee hr si sk bg rs lu is').split(' ');
-			function render(avg, count) {
-				document.querySelectorAll('[data-rating]').forEach(function (e) { e.textContent = avg.toFixed(1); });
-				document.querySelectorAll('[data-rating-count]').forEach(function (e) { e.textContent = count.toLocaleString('en-US'); });
-			}
-			try { var c = JSON.parse(localStorage.getItem(KEY)); if (c && Date.now() - c.t < TTL && c.count) { render(c.avg, c.count); return; } } catch (e) {}
-			var total = 0, weighted = 0, done = 0;
-			function finish() {
-				if (done < countries.length) return;
-				if (total > 0) {
-					var avg = weighted / total;
-					render(avg, total);
-					try { localStorage.setItem(KEY, JSON.stringify({ t: Date.now(), avg: avg, count: total })); } catch (e) {}
-				}
-			}
-			countries.forEach(function (co, i) {
-				var cb = 'kevcb_' + i;
-				window[cb] = function (d) {
-					done++;
-					if (d && d.results && d.results[0]) {
-						var r = d.results[0], n = r.userRatingCount || 0, a = r.averageUserRating || 0;
-						total += n; weighted += a * n;
-					}
-					finish(); delete window[cb];
-				};
-				var s = document.createElement('script');
-				s.async = true;
-				s.src = 'https://itunes.apple.com/' + co + '/lookup?id=' + APP + '&callback=' + cb;
-				s.onerror = function () { done++; finish(); };
-				document.body.appendChild(s);
-			});
-		})();
+		// Rating + count are rendered server-side from _config.yml and refreshed weekly
+		// by .github/workflows/update-ratings.yml (sums App Store storefronts). No live
+		// client fetch — keeps the page off ~70 JSONP requests per visit.
 	</script>
 </body>
 </html>
