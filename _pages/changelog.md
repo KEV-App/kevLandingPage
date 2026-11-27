@@ -9,6 +9,15 @@ include_in_header: true
 #### Any feedback, suggestions or advice can be sent directly to 29satnam@gmail.com.
 # Changelog
 
+## 7.1.2
+#### Nov 22, 2026
+
+* iPad and large screens now get a proper layout: live preview on one side, readings on the other, with Split View support.
+* Full foldable support. The inner screen gets the large layout, your Kelvin reading shows on the cover display, and no control sits on the crease.
+* More accurate light-source names. A few readings right at a band edge were labelled as the wrong type of light.
+* Steadier readings. Kelvin and tint numbers no longer shift around as they update.
+* Front-camera shots now save the right way up on the newest iPhones, and the place stamp shows your city and country instead of a street address.
+
 ## 7.1.0
 #### Aug 1, 2026
 
