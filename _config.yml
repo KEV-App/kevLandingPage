@@ -34,7 +34,7 @@ app_price_value: "2.99"
 # Rating + count + version are refreshed weekly by .github/workflows/update-ratings.yml
 # (scripts/update_ratings.py). Safe to edit by hand; the next run overwrites them.
 app_rating: "4.6"
-app_rating_count: "1,214"
+app_rating_count: "1,217"
 # Lifetime App Store downloads. Not in the iTunes lookup API, so update by hand.
 # This is DOWNLOADS, not ratings - do not use app_rating_count to describe users.
 app_downloads: "92,100"
